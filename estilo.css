@@ -232,3 +232,25 @@ body{
     }
 
 }
+.botoes-navegacao {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.botao-navegacao {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #f370ec;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-navegacao:hover {
+    transform: scale(1.05);
+    background: #f370ec;
+}
